@@ -1,0 +1,16 @@
+--- src/parser.py
++++ src/parser.py
+@@ -56,10 +56,10 @@
+             unique_urls = set()
+             
+             for link in links:
+                 href = link.get("href")
+-                if href and href.startswith("/catalog/") and href.count("/") >= 3:
++                # Фильтруем ссылки: отсекаем категории (короткие URL) и пагинацию
++                if href and href.startswith("/catalog/") and len(href) > 40 and "?" not in href:
+                     full_url = self.base_url + href
+-                    if full_url not in unique_urls and "?" not in full_url:
++                    if full_url not in unique_urls:
+                         unique_urls.add(full_url)
+ 
+             print(f"Найдено потенциальных товаров на странице: {len(unique_urls)}")
