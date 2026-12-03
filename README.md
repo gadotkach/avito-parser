@@ -33,9 +33,10 @@ python3 main.py
 Workflow `.github/workflows/daily_parse.yml`:
 
 - запускается по cron `0 3 * * *` (06:00 МСК);
+- скачивает исходники архивом ветки (без git checkout);
 - создаёт `config.py` из секретов;
 - запускает парсер;
-- кладёт `docs/avito_feed.xml` и пушит в `main`;
+- публикует `docs/avito_feed.xml` через GitHub API (`publish_feed.py`);
 - отдаёт XML как artifact.
 
 ## Публикация фида
