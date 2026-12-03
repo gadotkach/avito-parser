@@ -1,0 +1,17 @@
+# Секреты и локальные настройки
+config.py
+.env
+
+# Сгенерированные данные
+parsed_data.json
+avito_feed.xml
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# macOS
+.DS_Store
+*.log

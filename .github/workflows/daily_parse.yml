@@ -1,0 +1,81 @@
+name: Avito feed
+
+on:
+  schedule:
+    # 03:00 UTC = 06:00 МСК
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avito-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Create config.py from secrets
+        env:
+          MARKUP: ${{ secrets.MARKUP }}
+          CITY: ${{ secrets.CITY }}
+          ADDRESS: ${{ secrets.ADDRESS }}
+          CATEGORY: ${{ secrets.CATEGORY }}
+        run: |
+          python - <<'PY'
+          import os
+
+          missing = [k for k in ("MARKUP", "CITY", "ADDRESS", "CATEGORY") if not os.environ.get(k)]
+          if missing:
+              raise SystemExit("Не заданы GitHub Secrets: " + ", ".join(missing))
+
+          values = {
+              "MARKUP": float(os.environ["MARKUP"]),
+              "CITY": os.environ["CITY"],
+              "ADDRESS": os.environ["ADDRESS"],
+              "CATEGORY": os.environ["CATEGORY"],
+          }
+          with open("config.py", "w", encoding="utf-8") as f:
+              for key, value in values.items():
+                  f.write(f"{key} = {value!r}\n")
+          PY
+
+      - name: Run parser
+        run: python main.py
+
+      - name: Publish feed to docs/
+        run: |
+          mkdir -p docs
+          cp avito_feed.xml docs/avito_feed.xml
+          touch docs/.nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/avito_feed.xml docs/.nojekyll
+          if git diff --cached --quiet; then
+            echo "Feed did not change"
+          else
+            git commit -m "Update Avito feed"
+            git push
+          fi
+
+      - name: Upload XML artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: avito-feed
+          path: avito_feed.xml
+          retention-days: 14
