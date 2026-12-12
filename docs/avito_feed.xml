@@ -1,6 +1,28 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <Ads formatVersion="3" target="Avito.ru">
   <Ad>
+    <Id>midil-249932</Id>
+    <Title>Плита Калевала OSB-3 9мм 2500x1250</Title>
+    <Description><![CDATA[Плита древесностружечная Калевала OSB-3 9мм 2500*1250 (78шт/пал)]]></Description>
+    <Price>968</Price>
+    <Category>Ремонт и строительство</Category>
+    <Address>Саратов, Энгельс, Пробудение</Address>
+    <Images>
+      <Image url="https://midiltd.ru/upload/iblock/049/zpbu5ihu7q3i27489iz1gv1n1p4v2q97/01_23520.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>midil-239680</Id>
+    <Title>Плита Калевала OSB-3 18мм 2500x1250</Title>
+    <Description><![CDATA[Плита древесностружечная Калевала OSB-3 18мм 2500*1250 (39шт/пал)]]></Description>
+    <Price>1769</Price>
+    <Category>Ремонт и строительство</Category>
+    <Address>Саратов, Энгельс, Пробудение</Address>
+    <Images>
+      <Image url="https://midiltd.ru/upload/iblock/3df/osm463pxqo5hz3t2whgzf1g42f1349dg/tvi0000003796.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
     <Id>midil-239664</Id>
     <Title>Плита Калевала OSB-3 15мм 2500x1250</Title>
     <Description><![CDATA[Плита древесностружечная Калевала OSB-3 15мм 2500*1250 (48шт/пал)]]></Description>
@@ -12,14 +34,14 @@
     </Images>
   </Ad>
   <Ad>
-    <Id>midil-249934</Id>
-    <Title>Плита Муром OSB-3 12мм 1250x2500</Title>
-    <Description><![CDATA[Плита древесностружечная Муром OSB-3 12мм 1250*2500 (60шт/пал)]]></Description>
-    <Price>1192</Price>
+    <Id>midil-209814</Id>
+    <Title>Плита Kronospan/Ultraply OSB-3 9мм 1220x2440</Title>
+    <Description><![CDATA[Плита древесностружечная Kronospan/Ultraply OSB-3 9мм 1220*2440 (96шт/пал)]]></Description>
+    <Price>975</Price>
     <Category>Ремонт и строительство</Category>
     <Address>Саратов, Энгельс, Пробудение</Address>
     <Images>
-      <Image url="https://midiltd.ru/upload/iblock/049/zpbu5ihu7q3i27489iz1gv1n1p4v2q97/01_23520.jpg"/>
+      <Image url="https://midiltd.ru/upload/iblock/933/2rsjto6mb9hakcuuv6396236osiltwle/tvi0000015030.jpg"/>
     </Images>
   </Ad>
 </Ads>
