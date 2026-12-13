@@ -1,14 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <Ads formatVersion="3" target="Avito.ru">
   <Ad>
-    <Id>midil-249932</Id>
-    <Title>Плита Калевала OSB-3 9мм 2500x1250</Title>
-    <Description><![CDATA[Плита древесностружечная Калевала OSB-3 9мм 2500*1250 (78шт/пал)]]></Description>
-    <Price>968</Price>
+    <Id>midil-239336</Id>
+    <Title>Плита Kronospan/Ultraply OSB-3 22мм 1220x2440</Title>
+    <Description><![CDATA[Плита древесностружечная Kronospan/Ultraply OSB-3 22мм 1220*2440 ШИП-ПАЗ (40шт/пал)]]></Description>
+    <Price>2145</Price>
     <Category>Ремонт и строительство</Category>
     <Address>Саратов, Энгельс, Пробудение</Address>
     <Images>
-      <Image url="https://midiltd.ru/upload/iblock/049/zpbu5ihu7q3i27489iz1gv1n1p4v2q97/01_23520.jpg"/>
+      <Image url="https://midiltd.ru/upload/iblock/b9d/5i31v377ndo4cw2j1bsc81pmpizzpda7/5d85e86a_b76d_11ee_9be4_3cecef81e798_4c7e5ee6_b897_11ee_9be4_3cecef81e798.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>midil-261982</Id>
+    <Title>Плита НЛК OSB-3 9мм 1250x2500</Title>
+    <Description><![CDATA[Плита древесностружечная НЛК OSB-3 9мм 1250*2500 (75шт/пал)]]></Description>
+    <Price>985</Price>
+    <Category>Ремонт и строительство</Category>
+    <Address>Саратов, Энгельс, Пробудение</Address>
+    <Images>
+      <Image url="https://midiltd.ru/upload/iblock/3df/osm463pxqo5hz3t2whgzf1g42f1349dg/tvi0000003796.jpg"/>
     </Images>
   </Ad>
   <Ad>
@@ -23,25 +34,14 @@
     </Images>
   </Ad>
   <Ad>
-    <Id>midil-239664</Id>
-    <Title>Плита Калевала OSB-3 15мм 2500x1250</Title>
-    <Description><![CDATA[Плита древесностружечная Калевала OSB-3 15мм 2500*1250 (48шт/пал)]]></Description>
-    <Price>1446</Price>
+    <Id>midil-209808</Id>
+    <Title>Плита Kronospan/Ultraply OSB-3 9мм 1250x2500</Title>
+    <Description><![CDATA[ОСБ-3 9мм 1250*2500]]></Description>
+    <Price>958</Price>
     <Category>Ремонт и строительство</Category>
     <Address>Саратов, Энгельс, Пробудение</Address>
     <Images>
-      <Image url="https://midiltd.ru/upload/iblock/f4e/gurjaemiksbmriypoo756ec2z9shmu8h/tvi0000023519.jpg"/>
-    </Images>
-  </Ad>
-  <Ad>
-    <Id>midil-209814</Id>
-    <Title>Плита Kronospan/Ultraply OSB-3 9мм 1220x2440</Title>
-    <Description><![CDATA[Плита древесностружечная Kronospan/Ultraply OSB-3 9мм 1220*2440 (96шт/пал)]]></Description>
-    <Price>975</Price>
-    <Category>Ремонт и строительство</Category>
-    <Address>Саратов, Энгельс, Пробудение</Address>
-    <Images>
-      <Image url="https://midiltd.ru/upload/iblock/933/2rsjto6mb9hakcuuv6396236osiltwle/tvi0000015030.jpg"/>
+      <Image url="https://midiltd.ru/upload/iblock/10c/bmn2g36o9eglpfnf3m5exsw4bkbp3stt/tvi0000012097.jpg"/>
     </Images>
   </Ad>
 </Ads>
